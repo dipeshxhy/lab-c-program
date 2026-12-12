@@ -1,0 +1,24 @@
+// to scan matrix of order 2 * 3
+#include <stdio.h>
+int main()
+{
+  int a[2][3], i, j;
+  printf("Enter elements of matrix of order 2 * 3 rowwise \n");
+  for (i = 0; i < 2; i++)
+  {
+    for (j = 0; j < 3; j++)
+    {
+      scanf("%d", &a[i][j]);
+    }
+  }
+  printf("The elements of matrix are \n");
+  for (i = 0; i < 2; i++)
+  {
+    for (j = 0; j < 3; j++)
+    {
+      printf("%d\t", a[i][j]);
+    }
+    printf("\n");
+  }
+  return 0;
+}
