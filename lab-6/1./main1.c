@@ -3,10 +3,10 @@
 int sum(int n);
 int main(){
 int n1, s1=0;
-printf("Enter the n :\n");
+printf("Enter the n1 : ");
 scanf("%d",&n1);
 s1=sum(n1);
-printf("the sum is %d\n",s1);
+printf("The sum is %d\n",s1);
 return 0;
 }
 int sum(int n){
