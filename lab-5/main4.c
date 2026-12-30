@@ -16,7 +16,7 @@ int main()
     i++;
   }
   // sorting the string in alphabetical order
-  for (i = 0; i < len - 1; i++)
+  for (i = 0; i < len; i++)
   {
     for (j = i + 1; j < len; j++)
     {
