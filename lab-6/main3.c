@@ -5,7 +5,7 @@ int sum(int n);
 
 int main(){
 int n1, s1=0;
-printf("Enter a value of n1");
+printf("Enter a value of n1\n");
 scanf("%d",&n1);
 s1 = sum(n1);
 printf("The sum of first %d natural no is %d \n",n1,s1);

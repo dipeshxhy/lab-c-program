@@ -7,7 +7,7 @@ printf("Enter the n :\n");
 scanf("%d",&n1);
 s1=sum(n1);
 printf("the sum is %d\n",s1);
-  return 0;
+return 0;
 }
 int sum(int n){
   int s=0;
