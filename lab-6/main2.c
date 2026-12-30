@@ -1,3 +1,5 @@
+// 2. wap to swap two integer no using the concept of pass by reference
+
 #include<stdio.h>
 void swap(int *a, int *b);
 int main(){
@@ -9,7 +11,7 @@ printf("%d\t%d\n",a,b);
 swap(&a,&b);
 printf("After swapping:\n");
 printf("%d\t%d\n",a,b);
-  return 0;
+return 0;
 }
 void swap(int *a, int *b){
   int temp;
